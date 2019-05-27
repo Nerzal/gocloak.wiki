@@ -30,5 +30,3 @@ The script also generates an annotation with all commits merged since the last t
 
 And don't forget to execute:
 > $ git push origin --tags
-
-Run travis-ci for tags
