@@ -1,5 +1,7 @@
 ## Version Bumping
 
+Tool: https://github.com/SVilgelm/bumpversion
+
 bump_version.go tool makes it possible to create a new tag with increased minor version
 and an annotation.
 Usage:
