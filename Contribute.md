@@ -24,7 +24,7 @@ client.go:1593:26: error strings should not be capitalized or end with punctuati
 ```
 
 ## Version Bumping
-Tool: https://github.com/SVilgelm/bumptag
+Tool: https://github.com/sv-tools/bumptag
 
 `bumptag` tool makes it possible to create a new tag with increased version
 and an annotation.
